@@ -1,0 +1,6 @@
+{
+  "name": "The Only Intential Search Browser",
+  "description": "A high-fidelity platform for foreign exchange students and mentors featuring secure intent matching, messaging ciphers, and payment gateway sandbox.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
